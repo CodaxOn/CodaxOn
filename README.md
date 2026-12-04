@@ -86,10 +86,6 @@ Développeur web orienté **Front-End & Design d'Interfaces**, je conçois des a
 
 <br />
 
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph-fork.vercel.app/graph?username=CodaxOn&bg_color=141417&color=8b949e&line=a855f7&point=00f3ff&area=true&area_color=2e1065&border_color=26262b&radius=16&custom_title=Contributions%20in%20the%20last%20year" alt="Contribution Graph" />
-</div>
-
 <br />
 
 ## `📡 Contact`
