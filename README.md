@@ -10,10 +10,6 @@
 
 <br />
 
-<div align="center">
-  <img src="./asset/bento-dashboard.svg" width="100%" alt="CodaxOn Overview" />
-</div>
-
 ---
 
 ## `👤 Profil & Parcours`
