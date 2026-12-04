@@ -87,7 +87,7 @@ Développeur web orienté **Front-End & Design d'Interfaces**, je conçois des a
 <br />
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=CodaxOn&bg_color=141417&color=8b949e&line=a855f7&point=00f3ff&area=true&area_color=2e1065&border_color=26262b&radius=16&custom_title=Contributions%20in%20the%20last%20year" alt="Contribution Graph" />
+  <img width="98%" src="https://github-readme-activity-graph-fork.vercel.app/graph?username=CodaxOn&bg_color=141417&color=8b949e&line=a855f7&point=00f3ff&area=true&area_color=2e1065&border_color=26262b&radius=16&custom_title=Contributions%20in%20the%20last%20year" alt="Contribution Graph" />
 </div>
 
 <br />
@@ -95,10 +95,10 @@ Développeur web orienté **Front-End & Design d'Interfaces**, je conçois des a
 ## `📡 Contact`
 
 <div align="center">
-  <a href="mailto:email@exemple.fr">
+  <a href="mailto:TON_EMAIL_ICI">
     <img src="https://img.shields.io/badge/Email-Me_Contacter-141417?style=for-the-badge&logo=gmail&logoColor=00f3ff" />
   </a>
-  <a href="https://linkedin.com">
+  <a href="TON_LIEN_LINKEDIN_ICI">
     <img src="https://img.shields.io/badge/LinkedIn-Mon_Profil-141417?style=for-the-badge&logo=linkedin&logoColor=a855f7" />
   </a>
   <a href="https://github.com/CodaxOn?tab=followers">
